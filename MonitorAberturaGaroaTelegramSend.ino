@@ -7,9 +7,10 @@
  *  Hardware: 
  *    ESP32S / Placa Franzininho WiFi com base board LAB01 
  *    https://docs.franzininho.com.br/docs/franzininho-wifi-lab01/
+ *
  *  Dependências:
- *   
- *     
+ *   OLed: Wire, Adafruit_GFX, Adafruit_SSD1306
+ *   Wifi: WiFiMulti  
 */
 
 #include <Arduino.h>

@@ -8,8 +8,8 @@
  *    3. ssid e ssid_passw dados redes Wifi
  *    4. strStatusApiToken o token gerado p/ server do Garoa ;-)
 */
-
-  #define QTD_APS 2
+// ###################### D U M M Y ##########################
+  #define QTD_APS 1
 /*
 
 
